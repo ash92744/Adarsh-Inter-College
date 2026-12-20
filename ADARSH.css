@@ -375,16 +375,18 @@ nav .navigation ul li a.active {
     will-change: transform;
 }
 
-/* Navy wash (same hue) + soft wave into the page background */
+/* Navy wash (same hue) + soft wave into the page background.
+   Layer order matters: wave first = topmost, so its fill stays the clean
+   page background color instead of being darkened by the gradient. */
 #home::after,
 #about-home::after {
     content: "";
     position: absolute;
     inset: 0;
     background:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 110' preserveAspectRatio='none'%3E%3Cpath d='M0,60 C240,95 480,25 720,45 C960,65 1200,95 1440,55 L1440,110 L0,110 Z' fill='%23f9f9f9'/%3E%3C/svg%3E") bottom center / 100% 84px no-repeat,
         url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='linear' slope='0.05'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
-        linear-gradient(180deg, rgba(16, 28, 50, 0.55) 0%, rgba(16, 28, 50, 0.62) 55%, rgba(16, 28, 50, 0.78) 100%),
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 110' preserveAspectRatio='none'%3E%3Cpath d='M0,60 C240,95 480,25 720,45 C960,65 1200,95 1440,55 L1440,110 L0,110 Z' fill='%23f9f9f9'/%3E%3C/svg%3E") bottom center / 100% 84px no-repeat;
+        linear-gradient(180deg, rgba(16, 28, 50, 0.55) 0%, rgba(16, 28, 50, 0.62) 55%, rgba(16, 28, 50, 0.78) 100%);
     pointer-events: none;
 }
 
