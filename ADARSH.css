@@ -499,10 +499,10 @@ nav .navigation ul li a.active {
 .fea-box,
 .profiles {
     position: relative;
-    background: linear-gradient(180deg, var(--card) 0%, var(--card-2) 100%);
-    border: 1px solid rgba(16, 28, 50, 0.05);
+    background: linear-gradient(180deg, var(--navy-2) 0%, var(--navy) 100%);
+    border: 1px solid rgba(255, 255, 255, 0.10);
     border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-soft), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+    box-shadow: var(--shadow-soft), inset 0 1px 0 rgba(255, 255, 255, 0.10);
     text-align: start;
     overflow: hidden;
     transition: transform var(--speed) var(--ease),
@@ -553,15 +553,15 @@ nav .navigation ul li a.active {
 
 #features .fea-box i {
     font-size: 1.7rem;
-    color: var(--navy);
-    background: linear-gradient(160deg, rgba(253, 201, 56, 0.35), rgba(253, 201, 56, 0.15));
+    color: var(--navy-3);
+    background: linear-gradient(160deg, var(--yellow-2), var(--yellow));
     width: 64px;
     height: 64px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
     border-radius: 18px;
-    box-shadow: inset 0 0 0 1px rgba(253, 201, 56, 0.4);
+    box-shadow: 0 6px 16px rgba(253, 201, 56, 0.28);
     transition: transform var(--speed) var(--ease);
 }
 
@@ -572,7 +572,7 @@ nav .navigation ul li a.active {
 #features .fea-box h3 {
     font-size: 1.18rem;
     font-weight: 600;
-    color: var(--ink-2);
+    color: var(--white);
     padding: 18px 0 8px;
     font-family: 'Poppins', sans-serif;
 }
@@ -580,7 +580,7 @@ nav .navigation ul li a.active {
 #features .fea-box p {
     font-size: 0.95rem;
     font-weight: 400;
-    color: var(--muted);
+    color: rgba(255, 255, 255, 0.72);
     line-height: 1.75;
 }
 
@@ -610,6 +610,10 @@ nav .navigation ul li a.active {
     text-align: center;
 }
 
+.profiles h6 {
+    color: var(--white);
+}
+
 .profiles img {
     width: 100%;
     max-width: 230px;
@@ -629,7 +633,7 @@ nav .navigation ul li a.active {
 
 .profiles h6 {
     padding-top: var(--space-3);
-    color: var(--ink);
+    color: var(--white);
     font-family: 'Poppins', sans-serif;
     font-weight: 600;
 }
@@ -654,9 +658,10 @@ nav .navigation ul li a.active {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    background: var(--white);
-    border: 1px solid rgba(16, 28, 50, 0.12);
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(255, 255, 255, 0.25);
     border-radius: 12px;
+    color: var(--white);
     cursor: pointer;
     transition: background-color var(--speed) var(--ease),
         color var(--speed) var(--ease),
@@ -665,10 +670,10 @@ nav .navigation ul li a.active {
 }
 
 .pro-links i:hover {
-    background: var(--navy);
-    color: var(--yellow);
+    background: var(--yellow);
+    color: var(--navy);
     transform: translateY(-3px);
-    box-shadow: var(--shadow-soft);
+    box-shadow: 0 6px 16px rgba(253, 201, 56, 0.3);
 }
 
 /* ---------- ABOUT PAGE ---------- */
@@ -740,10 +745,10 @@ nav .navigation ul li a.active {
 .getin {
     width: 100%;
     max-width: 460px;
-    background: linear-gradient(180deg, var(--card) 0%, var(--card-2) 100%);
-    border: 1px solid rgba(16, 28, 50, 0.05);
+    background: linear-gradient(180deg, var(--navy-2) 0%, var(--navy) 100%);
+    border: 1px solid rgba(255, 255, 255, 0.10);
     border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-soft);
+    box-shadow: var(--shadow-soft), inset 0 1px 0 rgba(255, 255, 255, 0.10);
     padding: var(--space-5) var(--space-4);
 }
 
@@ -753,7 +758,7 @@ nav .navigation ul li a.active {
 }
 
 .getin-details h3 {
-    color: var(--ink-2);
+    color: var(--white);
     font-family: 'Poppins', sans-serif;
     font-size: 1rem;
     font-weight: 600;
@@ -763,8 +768,8 @@ nav .navigation ul li a.active {
 }
 
 .getin-details .get {
-    color: var(--navy);
-    background: linear-gradient(160deg, rgba(253, 201, 56, 0.4), rgba(253, 201, 56, 0.18));
+    color: var(--navy-3);
+    background: linear-gradient(160deg, var(--yellow-2), var(--yellow));
     width: 44px;
     height: 44px;
     display: inline-flex;
@@ -772,11 +777,11 @@ nav .navigation ul li a.active {
     justify-content: center;
     border-radius: 12px;
     flex: 0 0 auto;
-    box-shadow: inset 0 0 0 1px rgba(253, 201, 56, 0.45);
+    box-shadow: 0 6px 16px rgba(253, 201, 56, 0.28);
 }
 
 .getin-details p {
-    color: var(--muted);
+    color: rgba(255, 255, 255, 0.72);
     line-height: 1.7;
     font-size: 0.95rem;
     padding-left: 58px;   /* aligns under the text, past the icon badge */
