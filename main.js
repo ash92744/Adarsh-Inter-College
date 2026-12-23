@@ -6,6 +6,27 @@
 (function () {
     'use strict';
 
+    /* ---------- Mail compose helper (desktop: Gmail web, phone: mail app) ------
+       The Gmail web-compose URL is unreliable on phones, so mobile devices get a
+       mailto: link that opens their default mail app with the same pre-filled
+       details. Desktop keeps the existing Gmail compose tab. */
+    function isMobile() {
+        return /Android|iPhone|iPad|iPod|Opera Mini|IEMobile/i.test(navigator.userAgent) ||
+            (window.matchMedia && window.matchMedia('(pointer: coarse)').matches);
+    }
+
+    window.aicOpenCompose = function (to, subject, body) {
+        var gmailUrl = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(to) +
+            '&su=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+        var mailtoUrl = 'mailto:' + encodeURIComponent(to) +
+            '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+        if (isMobile()) {
+            window.location.href = mailtoUrl;
+        } else {
+            window.open(gmailUrl, '_blank');
+        }
+    };
+
     /* ---------- Sticky navbar: shadow + compact once scrolled ---------- */
     var nav = document.querySelector('nav.navTop');
     var toTop = null;

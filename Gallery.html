@@ -14,8 +14,8 @@
         href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
         rel="stylesheet">
     <script src="https://kit.fontawesome.com/2b05ff5e6f.js" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="ADARSH.css?v=8">
-    <script src="main.js?v=8" defer></script>
+    <link rel="stylesheet" href="ADARSH.css?v=9">
+    <script src="main.js?v=9" defer></script>
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"
         integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
 
@@ -124,9 +124,6 @@
         <script>
             function sendMail() {
                 var message = document.getElementById('message').value;
-                var email = "yashwantchauhan4u@gmail.com"; // Replace with your email
-                var subject = "AIC-Query"; // Replace with your desired subject
-                var body = encodeURIComponent(message); // Encode the message to handle special characters
 
                 // Check if required fields are filled
                 if (!message) {
@@ -134,11 +131,10 @@
                     return;
                 }
 
-                // Construct Gmail compose URL
-                var gmailUrl = "https://mail.google.com/mail/?view=cm&fs=1&to=" + email + "&su=" + encodeURIComponent(subject) + "&body=" + body;
-
-                window.open(gmailUrl, "_blank"); // Open Gmail in a new tab
+                // Opens Gmail compose on desktop; the phone's default mail app on mobile
+                window.aicOpenCompose("yashwantchauhan4u@gmail.com", "AIC-Query", message);
             }
+
         </script>
 
 
